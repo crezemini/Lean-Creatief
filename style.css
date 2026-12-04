@@ -115,7 +115,10 @@ h2 { font-size: clamp(32px, 4.3vw, 51px); line-height: 1.12; font-weight: 600; m
 .project-number { color: #b8c8bd; font: 600 12px "Manrope", Arial, sans-serif; }
 .project-detail .project-description { font-size: 12px; }
 .project-tags { margin-top: 17px; }
-.project-tags span { background: #f0f1eb; }
+.project-tags span { background: #f0f1eb; color: #25342a; border-color: #cbd2c7; }
+.project-detail .art-label { color: #465348; }
+.project-detail .art-center { color: #1d2b22; }
+.project-detail .art-center span { color: #557b3c; }
 .next-step-section { background: #101b14; padding: 62px 0; border-top: 1px solid var(--line); }
 .next-step-inner { display: flex; justify-content: space-between; align-items: center; gap: 28px; }
 .next-step-inner h2 { font-size: clamp(30px, 4vw, 45px); }
